@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE" />
+    <application>
+        <!-- Fills the test version with made up data. It is not in the released app. -->
+        <activity android:name=".SeedActivity" android:exported="true" android:theme="@android:style/Theme.NoDisplay" />
+        <!-- Plays the band, for a second emulator. -->
+        <activity android:name=".FakeBandActivity" android:exported="true" />
+    </application>
+</manifest>
