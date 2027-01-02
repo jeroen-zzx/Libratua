@@ -9,8 +9,8 @@ import android.net.Uri
 import android.os.Bundle
 
 /*
- * Keeps the look the same in FotoSlide, Salustua, Luxaeris and Libratua. This file is the same in all of them. Whoever changes it tells
- * the others, and each of them only listens to the others, known by the key they are signed with.
+ * Keeps the look the same in FotoSlide, Salustua, Luxaeris, Libratua and Lectaeris. This file is the same in all of them. Whoever changes
+ * it tells the others, and each of them only listens to the others, known by the key they are signed with.
  */
 
 /** The apps with the fingerprint of the key that signs them. */
@@ -19,6 +19,7 @@ private val FAMILY = mapOf(
     "io.github.jeroenzzx.salustua" to "29ce7efd412d0166589962a6bde6b71c8797185405d896cba718a276a4ef1233",
     "io.github.jeroenzzx.luxaeris" to "2b8f3c45822fbf4a682aa9120434e1797ce284a5be00f415634435ee2861cbb1",
     "io.github.jeroenzzx.libratua" to "821524d2ab7e30b87ac086c45faf4e9cadaf7dbb98951ba5a5c88bb48a217306",
+    "io.github.jeroenzzx.lectaeris" to "f0190a34dd1f82b838e17861b663b31664942821f9ffb436348be3b0126b05c6",
 )
 private const val TRIAL = ".debug"
 private const val SHOW = "show"

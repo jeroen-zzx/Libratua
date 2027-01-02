@@ -69,7 +69,7 @@ Alles staat in `app/src/main/java/io/github/jeroenzzx/libratua`.
 | `Home.kt`, `WeighScreen.kt`, `SleepScreen.kt`, `TrendScreen.kt` | De vier pagina's |
 | `SettingsScreen.kt`, `BandScreen.kt`, `Welcome.kt`, `Lock.kt` | Instellingen, bandje, welkom en vergrendeling |
 | `Fold.kt`, `Materials.kt`, `Look.kt`, `Charts.kt` | Het uiterlijk, volgens het FOLD-ontwerp |
-| `LookShare.kt` | Houdt het uiterlijk gelijk met Salustua, FotoSlide en Luxaeris |
+| `LookShare.kt` | Houdt het uiterlijk gelijk met Salustua, FotoSlide, Luxaeris en Lectaeris |
 
 In `app/src/debug` zitten een verzonnen persoon en een nagemaakt H59-bandje, om te testen zonder echte gegevens. Die zitten
 niet in de uitgebrachte app.

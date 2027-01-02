@@ -87,7 +87,7 @@ anything while another app is connected: the two would mix up each other's answe
 - Passes weight, and what the band measures, on to Health Connect if you want, for apps such as Salustua.
 - Backups in one file. Opening one adds what is missing and overwrites nothing.
 - A lock with a fingerprint, face or the phone's own lock.
-- The same look as Salustua, FotoSlide and Luxaeris: change it in one and it changes in all, unless you switch that off.
+- The same look as Salustua, FotoSlide, Luxaeris and Lectaeris: change it in one and it changes in all, unless you switch that off.
 
 ## Please note
 
